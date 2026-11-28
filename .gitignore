@@ -1,0 +1,12 @@
+data/raw/
+data/processed/
+*.npy
+*.npz
+*.joblib
+*.pkl
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.env
+.vscode/
