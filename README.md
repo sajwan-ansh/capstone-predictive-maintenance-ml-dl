@@ -2,7 +2,7 @@
 
 ## Project overview
 
-This research capstone compares four trained remaining useful life (RUL) predictors and three baselines on the NASA C-MAPSS FD004 benchmark. The repository contains executed notebooks, fitted artifacts, recorded predictions, model checkpoints, analysis scripts, and publication figures through Step 29.
+This research capstone compares four trained remaining useful life (RUL) predictors and three baselines on NASA C-MAPSS FD004 and IMS Bearing. FD004 Steps 1?29 and IMS Steps 1?34 are complete. The repository contains executed notebooks, fitted artifacts, recorded predictions, model checkpoints, analysis scripts, and publication figures.
 
 ## Research problem and objectives
 
@@ -119,4 +119,49 @@ FD004 preprocessing, baselines, Random Forest, XGBoost, LSTM, GRU, bounded sensi
 
 The study uses one simulated subset, one split and a limited learning-rate comparison. Robustness experiments represent simulated perturbations. Bootstrap intervals characterize engine-sampling uncertainty for fixed models. The results support predictive associations within the tested conditions.
 
-Pending work includes IMS Bearing implementation, cross-dataset comparison, multiple training seeds, additional statistical analysis where needed, an interactive predictive maintenance dashboard, the final paper, and the final demonstration.
+The standalone predictive maintenance application is planned for Batch D. The two benchmarks have different cohorts, feature representations, target units and experimental protocols. Model rankings depend on the dataset, metric and intervention.
+
+
+## IMS Bearing benchmark and robustness
+
+IMS uses three outer leave-one-experiment-out folds across four documented bearing trajectories. The input is a seven-snapshot history of vibration features with fold-local selection and scaling. The target is calendar hours until the documented acquisition endpoint. Its relationship to exact physical failure time is unknown, and the Set 3 archive extension is outside the primary labels. Overlapping windows and bearings on the same shaft limit statistical inference.
+
+GRU achieved the best experiment-balanced RMSE at **215.14 hours**. The age baseline led pooled RMSE at **236.57 hours**. All four trained models had negative R? on every complete held-out IMS experiment. XGBoost led the FD004 official benchmark at **35.67 cycles**. LSTM had small RMSE changes under the selected five-input missing-information conditions in both datasets, with different input types and imputation protocols. [IMS research report](RESEARCH_REPORT_IMS.md) ? [Cross-dataset comparison](CROSS_DATASET_COMPARISON.md) ? [IMS progress](PROGRESS_IMS.md)
+
+- [Preprocessing notebook](05_IMS_Preprocessing.ipynb) and [methods](experiments_IMS/METHODS.md)
+- [Model development notebook](06_IMS_Model_Development.ipynb) and [benchmark methods](experiments_IMS/BATCH_B_METHODS.md)
+- [Robustness and explainability notebook](07_IMS_Robustness_Explainability.ipynb) and [Batch C verification](experiments_IMS/batch_c/verification.json)
+
+### Replay the frozen IMS benchmark
+
+Use Python 3.13.5 and the existing `.venv_fd004_dl` interpreter described above. The recorded environment used PyTorch 2.8.0+cu126, CUDA runtime 12.6, XGBoost 3.1.2 and scikit-learn 1.6.1. Select the `fd004_dl` kernel in Jupyter or VS Code, or point the editor directly at `.venv_fd004_dl/Scripts/python.exe`. From the repo root, register it if needed.
+
+```powershell
+.\.venv_fd004_dl\Scripts\python.exe -m ipykernel install --user --name fd004_dl --display-name "Python (FD004 GPU)"
+.\.venv_fd004_dl\Scripts\python.exe -B experiments_IMS/evaluate_ims.py --verify-only
+```
+
+The three notebooks open from the repository root. For an external display kernel starting outside the clone, set `IMS_PROJECT_ROOT` to the clone path for the model and robustness notebooks. The existing project-local kernel can locate them from its environment. Raw recordings are unnecessary for verifying the frozen IMS benchmark or viewing Batch C. The repository retains all 18 compact fold NPZ inputs, 36 trained checkpoints, archived predictions and the three Batch C prediction archives for hash-verified replay. The environment metadata uses a project-relative interpreter path in this publication copy. Original scientific manifests and their hashed model and data inputs are preserved.
+
+### Rebuild IMS in a scratch checkout
+
+Download the source archives from the [NASA IMS Bearings catalog](https://data.nasa.gov/dataset/ims-bearings). Place the three RAR files in `IMS/`. Use an archive utility with RAR support to extract under `IMS/extracted/` while retaining these paths.
+
+| Archive | Directory containing the timestamped files |
+|---|---|
+| `1st_test.rar` | `IMS/extracted/1st_test/` |
+| `2nd_test.rar` | `IMS/extracted/2nd_test/` |
+| `3rd_test.rar` | `IMS/extracted/4th_test/txt/` |
+
+Run the following commands in order from the scratch checkout. The extractor and prep scripts regenerate the untracked extraction caches and published fold arrays. For independent training, use a clean experiment output tree in the scratch checkout by moving its archived `experiments_IMS/models`, `results`, `configuration` and `batch_c` directories aside first. Keep the research checkout intact. For a fresh robustness run using the shipped frozen artifacts, move aside only `experiments_IMS/batch_c` and run the last two commands. The model training and scoring drivers write new results. CUDA is needed to reproduce the recorded training configuration, and new fits or serialization can differ from the archived hashes.
+
+```powershell
+.\.venv_fd004_dl\Scripts\python.exe -B experiments_IMS/extract_ims.py
+.\.venv_fd004_dl\Scripts\python.exe -B experiments_IMS/prepare_ims.py
+.\.venv_fd004_dl\Scripts\python.exe -B experiments_IMS/train_ims.py
+.\.venv_fd004_dl\Scripts\python.exe -B experiments_IMS/evaluate_ims.py
+.\.venv_fd004_dl\Scripts\python.exe -B experiments_IMS/run_batch_c.py
+.\.venv_fd004_dl\Scripts\python.exe -B experiments_IMS/summarize_batch_c.py
+```
+
+A newly trained benchmark has a different historical inventory, so the publication-only archival comparison in the summarizer needs the corresponding new run's inventory. For exact audit and comparison use the shipped artifacts. FD004 generated NumPy arrays are locally regenerated from the original NASA distribution as documented above. Raw archives, waveform recordings, temporary extraction checkpoints and local Python environments remain outside Git.

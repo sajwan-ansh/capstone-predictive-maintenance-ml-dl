@@ -11,3 +11,6 @@ ipykernel==6.29.5
 jupyterlab==4.3.4
 psutil==5.9.0
 threadpoolctl==3.5.0
+
+# Executing archived FD004 and IMS notebooks
+nbclient==0.10.2
