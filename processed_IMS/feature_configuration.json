@@ -1,0 +1,59 @@
+{
+  "schema": 2,
+  "sample_rate_hz": 20000,
+  "samples_per_channel": 20480,
+  "fft_bin_hz": 0.9765625,
+  "bands_hz": [
+    [
+      0,
+      500
+    ],
+    [
+      500,
+      1000
+    ],
+    [
+      1000,
+      2000
+    ],
+    [
+      2000,
+      4000
+    ],
+    [
+      4000,
+      8000
+    ],
+    [
+      8000,
+      10000
+    ]
+  ],
+  "feature_order": [
+    "rms",
+    "kurtosis",
+    "spectral_centroid",
+    "spectral_spread",
+    "spectral_entropy",
+    "dominant_frequency",
+    "mean",
+    "std",
+    "variance",
+    "max_abs",
+    "peak_to_peak",
+    "skewness",
+    "crest_factor",
+    "shape_factor",
+    "impulse_factor",
+    "clearance_factor",
+    "signal_energy",
+    "band_fraction_0_500",
+    "band_fraction_500_1000",
+    "band_fraction_1000_2000",
+    "band_fraction_2000_4000",
+    "band_fraction_4000_8000",
+    "band_fraction_8000_10000"
+  ],
+  "bearing_representation": "Arithmetic mean of each independently computed channel feature",
+  "source": "IMS/Readme Document for IMS Bearing Data.pdf, pages 1\u20132"
+}

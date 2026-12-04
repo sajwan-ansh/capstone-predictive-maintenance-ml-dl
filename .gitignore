@@ -42,3 +42,28 @@ secrets*.json
 *.docx
 *.pdf
 !/experiments_FD004/**/figures/*.pdf
+
+# IMS source data and intermediate extraction checkpoints
+/IMS/*
+/processed_IMS/checkpoints/
+*.rar
+*.7z
+*.tar
+*.tar.gz
+checkpoint-*/
+*.ipynb.bak*
+*.ipynb.backup
+*.part
+*.partial
+*.pfx
+*.p12
+.netrc
+.npmrc
+.aws/
+.ssh/
+
+# Compact arrays required for frozen IMS inference and verification
+!/processed_IMS/model_ready/**/*.npz
+!/experiments_IMS/batch_c/results/set[123]_predictions.npz
+!/experiments_IMS/**/figures/*.pdf
+!/IMS/Readme Document for IMS Bearing Data.pdf

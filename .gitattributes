@@ -1,3 +1,7 @@
 # Preserve published research and frozen inputs byte for byte.
 experiments_FD004/** -text
 processed_FD004/** -text
+
+# Preserve IMS freeze manifests and result checksums across platforms.
+experiments_IMS/** -text
+processed_IMS/** -text

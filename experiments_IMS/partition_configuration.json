@@ -1,0 +1,116 @@
+{
+  "outer_group": "physical experiment",
+  "folds": [
+    {
+      "name": "test_set1/outer_refit",
+      "fit": [
+        "set2",
+        "set3"
+      ],
+      "test": [
+        "set1"
+      ]
+    },
+    {
+      "name": "test_set1/validate_set2",
+      "fit": [
+        "set3"
+      ],
+      "validation": [
+        "set2"
+      ],
+      "outer_test": [
+        "set1"
+      ]
+    },
+    {
+      "name": "test_set1/validate_set3",
+      "fit": [
+        "set2"
+      ],
+      "validation": [
+        "set3"
+      ],
+      "outer_test": [
+        "set1"
+      ]
+    },
+    {
+      "name": "test_set2/outer_refit",
+      "fit": [
+        "set1",
+        "set3"
+      ],
+      "test": [
+        "set2"
+      ]
+    },
+    {
+      "name": "test_set2/validate_set1",
+      "fit": [
+        "set3"
+      ],
+      "validation": [
+        "set1"
+      ],
+      "outer_test": [
+        "set2"
+      ]
+    },
+    {
+      "name": "test_set2/validate_set3",
+      "fit": [
+        "set1"
+      ],
+      "validation": [
+        "set3"
+      ],
+      "outer_test": [
+        "set2"
+      ]
+    },
+    {
+      "name": "test_set3/outer_refit",
+      "fit": [
+        "set1",
+        "set2"
+      ],
+      "test": [
+        "set3"
+      ]
+    },
+    {
+      "name": "test_set3/validate_set1",
+      "fit": [
+        "set2"
+      ],
+      "validation": [
+        "set1"
+      ],
+      "outer_test": [
+        "set3"
+      ]
+    },
+    {
+      "name": "test_set3/validate_set2",
+      "fit": [
+        "set1"
+      ],
+      "validation": [
+        "set2"
+      ],
+      "outer_test": [
+        "set3"
+      ]
+    }
+  ],
+  "steps": 7,
+  "max_gap_seconds": 900,
+  "short_histories": "drop",
+  "correlation_limit": 0.995,
+  "scale_atol": 1e-12,
+  "scale_rtol": 1e-10,
+  "target": "uncapped elapsed hours to documented recording endpoint",
+  "target_as_input": false,
+  "timestamp_as_input": false
+}

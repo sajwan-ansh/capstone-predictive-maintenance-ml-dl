@@ -1,0 +1,124 @@
+{
+  "status": "passed",
+  "fold_preprocessors": 9,
+  "partition_files": 18,
+  "reloaded_window_rows": 65996,
+  "checks": [
+    "Experiment isolation for every fit, validation, test and reserved outer test group",
+    "Training-only parameter replay and deterministic feature ordering",
+    "Exact source replay for every chronological within-bearing window",
+    "No input timestamps after the target anchor and no long gaps",
+    "Exact uncapped endpoint labels and matching metadata",
+    "Finite values, dtypes, array shapes and flat/sequential equality"
+  ],
+  "partitions": [
+    {
+      "partition": "test_set1/outer_refit",
+      "role": "fit",
+      "reloaded_windows": 5402,
+      "status": "passed"
+    },
+    {
+      "partition": "test_set1/outer_refit",
+      "role": "test",
+      "reloaded_windows": 4026,
+      "status": "passed"
+    },
+    {
+      "partition": "test_set1/validate_set2",
+      "role": "fit",
+      "reloaded_windows": 4424,
+      "status": "passed"
+    },
+    {
+      "partition": "test_set1/validate_set2",
+      "role": "validation",
+      "reloaded_windows": 978,
+      "status": "passed"
+    },
+    {
+      "partition": "test_set1/validate_set3",
+      "role": "fit",
+      "reloaded_windows": 978,
+      "status": "passed"
+    },
+    {
+      "partition": "test_set1/validate_set3",
+      "role": "validation",
+      "reloaded_windows": 4424,
+      "status": "passed"
+    },
+    {
+      "partition": "test_set2/outer_refit",
+      "role": "fit",
+      "reloaded_windows": 8450,
+      "status": "passed"
+    },
+    {
+      "partition": "test_set2/outer_refit",
+      "role": "test",
+      "reloaded_windows": 978,
+      "status": "passed"
+    },
+    {
+      "partition": "test_set2/validate_set1",
+      "role": "fit",
+      "reloaded_windows": 4424,
+      "status": "passed"
+    },
+    {
+      "partition": "test_set2/validate_set1",
+      "role": "validation",
+      "reloaded_windows": 4026,
+      "status": "passed"
+    },
+    {
+      "partition": "test_set2/validate_set3",
+      "role": "fit",
+      "reloaded_windows": 4026,
+      "status": "passed"
+    },
+    {
+      "partition": "test_set2/validate_set3",
+      "role": "validation",
+      "reloaded_windows": 4424,
+      "status": "passed"
+    },
+    {
+      "partition": "test_set3/outer_refit",
+      "role": "fit",
+      "reloaded_windows": 5004,
+      "status": "passed"
+    },
+    {
+      "partition": "test_set3/outer_refit",
+      "role": "test",
+      "reloaded_windows": 4424,
+      "status": "passed"
+    },
+    {
+      "partition": "test_set3/validate_set1",
+      "role": "fit",
+      "reloaded_windows": 978,
+      "status": "passed"
+    },
+    {
+      "partition": "test_set3/validate_set1",
+      "role": "validation",
+      "reloaded_windows": 4026,
+      "status": "passed"
+    },
+    {
+      "partition": "test_set3/validate_set2",
+      "role": "fit",
+      "reloaded_windows": 4026,
+      "status": "passed"
+    },
+    {
+      "partition": "test_set3/validate_set2",
+      "role": "validation",
+      "reloaded_windows": 978,
+      "status": "passed"
+    }
+  ]
+}
