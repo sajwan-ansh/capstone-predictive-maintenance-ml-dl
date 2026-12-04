@@ -1,0 +1,74 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "tuning_seed": 42,
+  "grids": {
+    "RF": [
+      {
+        "n_estimators": 48,
+        "max_depth": 8,
+        "min_samples_leaf": 4
+      },
+      {
+        "n_estimators": 80,
+        "max_depth": 12,
+        "min_samples_leaf": 2
+      },
+      {
+        "n_estimators": 80,
+        "max_depth": null,
+        "min_samples_leaf": 6
+      }
+    ],
+    "XGB": [
+      {
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "min_child_weight": 3
+      },
+      {
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "min_child_weight": 3
+      },
+      {
+        "max_depth": 5,
+        "learning_rate": 0.1,
+        "min_child_weight": 6
+      }
+    ],
+    "LSTM": [
+      {
+        "lr": 0.001
+      },
+      {
+        "lr": 0.0003
+      }
+    ],
+    "GRU": [
+      {
+        "lr": 0.001
+      },
+      {
+        "lr": 0.0003
+      }
+    ]
+  },
+  "max_epochs": 30,
+  "batch_size": 128,
+  "hidden_size": 64,
+  "xgb_round_limit": 300,
+  "xgb_early_stopping_rounds": 20,
+  "layer_count": 1,
+  "cpu_threads": 4,
+  "validation_aggregation": "equal arithmetic mean of two experiment RMSEs",
+  "tie_break": "first candidate in declared grid",
+  "final_budget": "round-half-up mean of the two best inner budgets",
+  "target": "Batch A uncapped endpoint hours",
+  "lower_prediction_clip_hours": 0,
+  "age_tail": "zero when all fitting trajectories have shorter age",
+  "stages": "training-target 1/3 and 2/3 quantiles, thresholds in hours"
+}

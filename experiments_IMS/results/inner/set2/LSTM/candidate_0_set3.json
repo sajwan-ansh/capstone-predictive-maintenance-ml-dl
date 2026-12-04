@@ -1,0 +1,166 @@
+{
+  "candidate": 0,
+  "params": {
+    "lr": 0.001
+  },
+  "validation": "set3",
+  "fit": "set1",
+  "validation_rmse": 355.00745953350633,
+  "center": 321.61953386322233,
+  "scale": 234.46213655438967,
+  "best": 4,
+  "seconds": 2.6774082000001727,
+  "parameters": 22337,
+  "history": [
+    {
+      "step": 1,
+      "train_scaled_mse": 0.6585956811904907,
+      "validation_rmse": 499.18525747640825
+    },
+    {
+      "step": 2,
+      "train_scaled_mse": 0.23997728526592255,
+      "validation_rmse": 518.5630448815451
+    },
+    {
+      "step": 3,
+      "train_scaled_mse": 0.14902010560035706,
+      "validation_rmse": 496.41317805419743
+    },
+    {
+      "step": 4,
+      "train_scaled_mse": 0.08222543448209763,
+      "validation_rmse": 355.00745953350633
+    },
+    {
+      "step": 5,
+      "train_scaled_mse": 0.060704316943883896,
+      "validation_rmse": 364.7844755487244
+    },
+    {
+      "step": 6,
+      "train_scaled_mse": 0.052302177995443344,
+      "validation_rmse": 363.6043976750149
+    },
+    {
+      "step": 7,
+      "train_scaled_mse": 0.04265240579843521,
+      "validation_rmse": 373.0516934441801
+    },
+    {
+      "step": 8,
+      "train_scaled_mse": 0.037325676530599594,
+      "validation_rmse": 395.23733058332755
+    },
+    {
+      "step": 9,
+      "train_scaled_mse": 0.03278832137584686,
+      "validation_rmse": 443.3671927145364
+    },
+    {
+      "step": 10,
+      "train_scaled_mse": 0.02866809256374836,
+      "validation_rmse": 465.08690749210155
+    },
+    {
+      "step": 11,
+      "train_scaled_mse": 0.02605437859892845,
+      "validation_rmse": 490.99339646365115
+    },
+    {
+      "step": 12,
+      "train_scaled_mse": 0.022145505994558334,
+      "validation_rmse": 506.2307965346301
+    },
+    {
+      "step": 13,
+      "train_scaled_mse": 0.019228143617510796,
+      "validation_rmse": 513.2796595266608
+    },
+    {
+      "step": 14,
+      "train_scaled_mse": 0.017947448417544365,
+      "validation_rmse": 522.8265787189822
+    },
+    {
+      "step": 15,
+      "train_scaled_mse": 0.0178584735840559,
+      "validation_rmse": 539.1649218567399
+    },
+    {
+      "step": 16,
+      "train_scaled_mse": 0.01780661568045616,
+      "validation_rmse": 539.5455154662246
+    },
+    {
+      "step": 17,
+      "train_scaled_mse": 0.015170978382229805,
+      "validation_rmse": 535.4007966707672
+    },
+    {
+      "step": 18,
+      "train_scaled_mse": 0.014939052984118462,
+      "validation_rmse": 534.6986263540654
+    },
+    {
+      "step": 19,
+      "train_scaled_mse": 0.014509743079543114,
+      "validation_rmse": 526.2333869659732
+    },
+    {
+      "step": 20,
+      "train_scaled_mse": 0.012471756897866726,
+      "validation_rmse": 526.9670043554622
+    },
+    {
+      "step": 21,
+      "train_scaled_mse": 0.012087230570614338,
+      "validation_rmse": 524.4911204427565
+    },
+    {
+      "step": 22,
+      "train_scaled_mse": 0.011304432526230812,
+      "validation_rmse": 517.7282824902718
+    },
+    {
+      "step": 23,
+      "train_scaled_mse": 0.011065741069614887,
+      "validation_rmse": 513.8452043936805
+    },
+    {
+      "step": 24,
+      "train_scaled_mse": 0.010984525084495544,
+      "validation_rmse": 507.9629052168316
+    },
+    {
+      "step": 25,
+      "train_scaled_mse": 0.010541701689362526,
+      "validation_rmse": 501.6276185818838
+    },
+    {
+      "step": 26,
+      "train_scaled_mse": 0.010154062882065773,
+      "validation_rmse": 495.9848229938775
+    },
+    {
+      "step": 27,
+      "train_scaled_mse": 0.010052955709397793,
+      "validation_rmse": 490.1656681383112
+    },
+    {
+      "step": 28,
+      "train_scaled_mse": 0.009682359173893929,
+      "validation_rmse": 487.0890527560252
+    },
+    {
+      "step": 29,
+      "train_scaled_mse": 0.009193876758217812,
+      "validation_rmse": 482.22608568624895
+    },
+    {
+      "step": 30,
+      "train_scaled_mse": 0.009369004517793655,
+      "validation_rmse": 476.75727110452823
+    }
+  ]
+}

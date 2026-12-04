@@ -1,0 +1,5 @@
+experiment,bearing,failure_type,early,intermediate,late
+set1,3,inner race,488,357,1168
+set1,4,roller element,488,357,1168
+set2,1,outer race,322,328,328
+set3,3,outer race,1502,1426,1496

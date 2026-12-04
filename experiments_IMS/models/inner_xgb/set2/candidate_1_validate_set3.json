@@ -1,0 +1,14 @@
+{
+  "params": {
+    "max_depth": 5,
+    "learning_rate": 0.05,
+    "min_child_weight": 3
+  },
+  "seed": 42,
+  "validation": "set3",
+  "inner_fit": "set1",
+  "best_round": 2,
+  "validation_rmse": 218.67336579504098,
+  "model_sha256": "f8316ee6161a51bde4e56b53611916a4171c52212e6f2e705a430db267edb4e6",
+  "predictions_sha256": "debab32abbf3a8d6e419d438caa66d150a157389148210212ad42238b2909c43"
+}

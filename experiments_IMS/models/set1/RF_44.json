@@ -1,0 +1,23 @@
+{
+  "family": "RF",
+  "seed": 44,
+  "fold": "set1",
+  "feature_count": 19,
+  "training_device": "cpu",
+  "model_file": "experiments_IMS/models/set1/RF_44.joblib",
+  "model_sha256": "74272b2a2903e4ca77ffad3b9fec4cc568acf8e096c5d03eced6150a3b3b9749",
+  "config": {
+    "selected": 1,
+    "params": {
+      "n_estimators": 80,
+      "max_depth": 12,
+      "min_samples_leaf": 2
+    },
+    "budget": null,
+    "inner_rmse": 436.40768783055165
+  },
+  "best": null,
+  "seconds": 10.338794600000256,
+  "parameters": null,
+  "history": []
+}

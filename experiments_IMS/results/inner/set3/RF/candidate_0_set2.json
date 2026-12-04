@@ -1,0 +1,15 @@
+{
+  "candidate": 0,
+  "params": {
+    "n_estimators": 48,
+    "max_depth": 8,
+    "min_samples_leaf": 4
+  },
+  "validation": "set2",
+  "fit": "set1",
+  "validation_rmse": 511.9398409557888,
+  "best": null,
+  "seconds": 3.915081099999952,
+  "parameters": null,
+  "history": []
+}

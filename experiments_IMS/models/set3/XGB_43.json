@@ -1,0 +1,23 @@
+{
+  "family": "XGB",
+  "seed": 43,
+  "fold": "set3",
+  "feature_count": 22,
+  "training_device": "cpu",
+  "model_file": "experiments_IMS/models/set3/XGB_43.ubj",
+  "model_sha256": "ec64178a00a0f00486682fe660b640b3796217237a65bc99501bea5259464083",
+  "config": {
+    "selected": 1,
+    "params": {
+      "max_depth": 5,
+      "learning_rate": 0.05,
+      "min_child_weight": 3
+    },
+    "budget": 22,
+    "inner_rmse": 265.48519112532784
+  },
+  "best": 22,
+  "seconds": 0.15752639999936946,
+  "parameters": null,
+  "history": []
+}

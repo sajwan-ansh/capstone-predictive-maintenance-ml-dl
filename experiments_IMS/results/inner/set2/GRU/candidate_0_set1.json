@@ -1,0 +1,166 @@
+{
+  "candidate": 0,
+  "params": {
+    "lr": 0.001
+  },
+  "validation": "set1",
+  "fit": "set3",
+  "validation_rmse": 271.82788045904414,
+  "center": 376.2913159282701,
+  "scale": 218.57350549075767,
+  "best": 29,
+  "seconds": 2.8252199999997174,
+  "parameters": 16193,
+  "history": [
+    {
+      "step": 1,
+      "train_scaled_mse": 0.5365222692489624,
+      "validation_rmse": 323.82113612148396
+    },
+    {
+      "step": 2,
+      "train_scaled_mse": 0.13072215020656586,
+      "validation_rmse": 312.5861974161945
+    },
+    {
+      "step": 3,
+      "train_scaled_mse": 0.09253033995628357,
+      "validation_rmse": 299.17778153358404
+    },
+    {
+      "step": 4,
+      "train_scaled_mse": 0.07764958590269089,
+      "validation_rmse": 307.86421405110565
+    },
+    {
+      "step": 5,
+      "train_scaled_mse": 0.06768251210451126,
+      "validation_rmse": 307.32392144178584
+    },
+    {
+      "step": 6,
+      "train_scaled_mse": 0.06168491020798683,
+      "validation_rmse": 302.73177088174316
+    },
+    {
+      "step": 7,
+      "train_scaled_mse": 0.056846071034669876,
+      "validation_rmse": 295.9004187155919
+    },
+    {
+      "step": 8,
+      "train_scaled_mse": 0.05283205956220627,
+      "validation_rmse": 297.1951795240885
+    },
+    {
+      "step": 9,
+      "train_scaled_mse": 0.04897711053490639,
+      "validation_rmse": 306.70731316334496
+    },
+    {
+      "step": 10,
+      "train_scaled_mse": 0.04563984274864197,
+      "validation_rmse": 312.6592376312503
+    },
+    {
+      "step": 11,
+      "train_scaled_mse": 0.04299107566475868,
+      "validation_rmse": 307.23735937664486
+    },
+    {
+      "step": 12,
+      "train_scaled_mse": 0.039100997149944305,
+      "validation_rmse": 300.2218704099817
+    },
+    {
+      "step": 13,
+      "train_scaled_mse": 0.03665810823440552,
+      "validation_rmse": 295.66942284677094
+    },
+    {
+      "step": 14,
+      "train_scaled_mse": 0.03416818007826805,
+      "validation_rmse": 289.6673505335478
+    },
+    {
+      "step": 15,
+      "train_scaled_mse": 0.032291267067193985,
+      "validation_rmse": 289.49850384063336
+    },
+    {
+      "step": 16,
+      "train_scaled_mse": 0.03085792250931263,
+      "validation_rmse": 287.97962464739953
+    },
+    {
+      "step": 17,
+      "train_scaled_mse": 0.030481118708848953,
+      "validation_rmse": 289.41154372410784
+    },
+    {
+      "step": 18,
+      "train_scaled_mse": 0.028181275352835655,
+      "validation_rmse": 295.0579398971119
+    },
+    {
+      "step": 19,
+      "train_scaled_mse": 0.02660745568573475,
+      "validation_rmse": 299.40388758784906
+    },
+    {
+      "step": 20,
+      "train_scaled_mse": 0.025662967935204506,
+      "validation_rmse": 294.5607392915196
+    },
+    {
+      "step": 21,
+      "train_scaled_mse": 0.02431628480553627,
+      "validation_rmse": 296.34446211948506
+    },
+    {
+      "step": 22,
+      "train_scaled_mse": 0.023532165214419365,
+      "validation_rmse": 297.2427816947643
+    },
+    {
+      "step": 23,
+      "train_scaled_mse": 0.02261839248239994,
+      "validation_rmse": 294.13287034724794
+    },
+    {
+      "step": 24,
+      "train_scaled_mse": 0.022104760631918907,
+      "validation_rmse": 284.6514221314243
+    },
+    {
+      "step": 25,
+      "train_scaled_mse": 0.021039025858044624,
+      "validation_rmse": 291.3281401617207
+    },
+    {
+      "step": 26,
+      "train_scaled_mse": 0.020552698522806168,
+      "validation_rmse": 289.34854151196504
+    },
+    {
+      "step": 27,
+      "train_scaled_mse": 0.019502516835927963,
+      "validation_rmse": 291.9825987361764
+    },
+    {
+      "step": 28,
+      "train_scaled_mse": 0.018450316041707993,
+      "validation_rmse": 288.6348156551678
+    },
+    {
+      "step": 29,
+      "train_scaled_mse": 0.017595315352082253,
+      "validation_rmse": 271.82788045904414
+    },
+    {
+      "step": 30,
+      "train_scaled_mse": 0.017353631556034088,
+      "validation_rmse": 273.7502129331069
+    }
+  ]
+}

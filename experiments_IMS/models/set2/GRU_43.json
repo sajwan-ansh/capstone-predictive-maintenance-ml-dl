@@ -1,0 +1,28 @@
+{
+  "family": "GRU",
+  "seed": 43,
+  "fold": "set2",
+  "feature_count": 22,
+  "training_device": "cuda",
+  "model_file": "experiments_IMS/models/set2/GRU_43.pt",
+  "model_sha256": "5f43fcb8d64f39ee4ee1634ed586024525fb2f71e068e78192c4c23f4c6672bd",
+  "config": {
+    "selected": 1,
+    "params": {
+      "lr": 0.0003
+    },
+    "budget": 1,
+    "inner_rmse": 279.46743954954763
+  },
+  "center": 350.2429615384616,
+  "scale": 227.92435326764655,
+  "best": 1,
+  "seconds": 0.16224759999931848,
+  "parameters": 16961,
+  "history": [
+    {
+      "step": 1,
+      "train_scaled_mse": 0.8758005499839783
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "candidate": 0,
+  "params": {
+    "lr": 0.001
+  },
+  "validation": "set2",
+  "fit": "set1",
+  "validation_rmse": 586.5954218376272,
+  "center": 321.61953386322233,
+  "scale": 234.46213655438967,
+  "best": 7,
+  "seconds": 3.7832274000002144,
+  "parameters": 16769,
+  "history": [
+    {
+      "step": 1,
+      "train_scaled_mse": 0.4763839542865753,
+      "validation_rmse": 637.1109951045985
+    },
+    {
+      "step": 2,
+      "train_scaled_mse": 0.24723279476165771,
+      "validation_rmse": 648.5024298241315
+    },
+    {
+      "step": 3,
+      "train_scaled_mse": 0.1522878110408783,
+      "validation_rmse": 614.8153503635594
+    },
+    {
+      "step": 4,
+      "train_scaled_mse": 0.10798260569572449,
+      "validation_rmse": 586.9267845305378
+    },
+    {
+      "step": 5,
+      "train_scaled_mse": 0.08547001332044601,
+      "validation_rmse": 587.218219442025
+    },
+    {
+      "step": 6,
+      "train_scaled_mse": 0.07273874431848526,
+      "validation_rmse": 598.8715897282722
+    },
+    {
+      "step": 7,
+      "train_scaled_mse": 0.05881853401660919,
+      "validation_rmse": 586.5954218376272
+    },
+    {
+      "step": 8,
+      "train_scaled_mse": 0.05436588451266289,
+      "validation_rmse": 599.4176497110693
+    },
+    {
+      "step": 9,
+      "train_scaled_mse": 0.04545135423541069,
+      "validation_rmse": 623.7079247582004
+    },
+    {
+      "step": 10,
+      "train_scaled_mse": 0.04427999630570412,
+      "validation_rmse": 612.5064873031039
+    },
+    {
+      "step": 11,
+      "train_scaled_mse": 0.041369158774614334,
+      "validation_rmse": 630.3236401248546
+    },
+    {
+      "step": 12,
+      "train_scaled_mse": 0.035960085690021515,
+      "validation_rmse": 630.8598501435515
+    },
+    {
+      "step": 13,
+      "train_scaled_mse": 0.032511528581380844,
+      "validation_rmse": 620.5748384070608
+    },
+    {
+      "step": 14,
+      "train_scaled_mse": 0.030807526782155037,
+      "validation_rmse": 632.2693515209849
+    },
+    {
+      "step": 15,
+      "train_scaled_mse": 0.030827391892671585,
+      "validation_rmse": 628.5590457428987
+    },
+    {
+      "step": 16,
+      "train_scaled_mse": 0.029108038172125816,
+      "validation_rmse": 636.536427316961
+    },
+    {
+      "step": 17,
+      "train_scaled_mse": 0.026506556198000908,
+      "validation_rmse": 628.9995708884364
+    },
+    {
+      "step": 18,
+      "train_scaled_mse": 0.025075245648622513,
+      "validation_rmse": 634.5472276025616
+    },
+    {
+      "step": 19,
+      "train_scaled_mse": 0.024413159117102623,
+      "validation_rmse": 625.4510855411716
+    },
+    {
+      "step": 20,
+      "train_scaled_mse": 0.02326228842139244,
+      "validation_rmse": 633.0228199623326
+    },
+    {
+      "step": 21,
+      "train_scaled_mse": 0.021184388548135757,
+      "validation_rmse": 632.0882386146606
+    },
+    {
+      "step": 22,
+      "train_scaled_mse": 0.020594988018274307,
+      "validation_rmse": 629.4684188297961
+    },
+    {
+      "step": 23,
+      "train_scaled_mse": 0.01859469525516033,
+      "validation_rmse": 626.2604344775851
+    },
+    {
+      "step": 24,
+      "train_scaled_mse": 0.01760297641158104,
+      "validation_rmse": 628.1612704422356
+    },
+    {
+      "step": 25,
+      "train_scaled_mse": 0.01730951853096485,
+      "validation_rmse": 628.2554669282849
+    },
+    {
+      "step": 26,
+      "train_scaled_mse": 0.016168126836419106,
+      "validation_rmse": 633.0974904107344
+    },
+    {
+      "step": 27,
+      "train_scaled_mse": 0.01588353142142296,
+      "validation_rmse": 629.2725507155214
+    },
+    {
+      "step": 28,
+      "train_scaled_mse": 0.014317216351628304,
+      "validation_rmse": 626.5946193738814
+    },
+    {
+      "step": 29,
+      "train_scaled_mse": 0.013528014533221722,
+      "validation_rmse": 621.3851564376042
+    },
+    {
+      "step": 30,
+      "train_scaled_mse": 0.01368626207113266,
+      "validation_rmse": 629.2871706725728
+    }
+  ]
+}

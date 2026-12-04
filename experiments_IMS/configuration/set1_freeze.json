@@ -1,0 +1,82 @@
+{
+  "test": "set1",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "artifacts": {
+    "experiments_IMS/configuration/batch_b_plan.json": "f7b09903c3e3bcc6e9b0f3720bd5da86a350b95d5e653db6ae00773ca6d66f19",
+    "experiments_IMS/configuration/set1_GRU_selection.json": "97ecbc4a96564a242d80c690964416a96baa9145dcdb5b49d5dcf5f3382ef3cf",
+    "experiments_IMS/configuration/set1_LSTM_selection.json": "64141b80ef769ace34dd8200757e38aba7cfc7af06b220a3a604bee0ecd653dd",
+    "experiments_IMS/configuration/set1_RF_selection.json": "70b9219083aa610392d4366629f45d80736c48ad09046fadb0a97dac5fd91d19",
+    "experiments_IMS/configuration/set1_XGB_selection.json": "dd5146658ef054cd13d7af0bce76055e0f85dad14c2dbd4f35bb8aaf33f4cbf7",
+    "experiments_IMS/models/set1/baselines.json": "7a62f9ede1568a27eed1443c0eb586d7a00f9e37d44dc8445d727cb9f279fe1e",
+    "experiments_IMS/models/set1/GRU_42.json": "e128e4d98ac3d18dd569c99a3ba09ceaf1c8d2c10164d13c809dd5353c627fd1",
+    "experiments_IMS/models/set1/GRU_42.pt": "5658b0f45fb38155070b9badffeebf644cdc614459056c0d755a5b9b2542ebac",
+    "experiments_IMS/models/set1/GRU_43.json": "ee20105711fdbaf43a1ff3c2305f322b3eb4e84dc2552aee86aca2fad1d849d3",
+    "experiments_IMS/models/set1/GRU_43.pt": "9a90a04d9ea91416ca9260b3d9ea9c037afc6b25e2b2afd3a5fae374a181505c",
+    "experiments_IMS/models/set1/GRU_44.json": "9de122a0aa428dd4ea76de13dc934e13e3f66833f201e512a848444d28a3119b",
+    "experiments_IMS/models/set1/GRU_44.pt": "f026982feeca5161b605b0e9bba05766945da83bee04a751a03fd6d638c6e59d",
+    "experiments_IMS/models/set1/LSTM_42.json": "0ab50ceac8ddd1cf0cfb351b481736000a5a0e412846148769da017c34cd65c2",
+    "experiments_IMS/models/set1/LSTM_42.pt": "588fa2ba21039d36f3ce6821a41c8476e5fc2a261d216c7f2932a90ba1adcbb8",
+    "experiments_IMS/models/set1/LSTM_43.json": "e17d7f61152f42af098a87d275b66913c318de6657fc1a7ebd34118e71a7c1ee",
+    "experiments_IMS/models/set1/LSTM_43.pt": "6cc3d0fd0c412b425486ef55fde9020b8047bccbe30750e08a7ca9790f1d8c9e",
+    "experiments_IMS/models/set1/LSTM_44.json": "41deaefb7d0546f3ad33c480b432bed25a671669adcd9dfca779150d35a73f39",
+    "experiments_IMS/models/set1/LSTM_44.pt": "230fe95aa858f8d6fc92850d262f8137bd0c0bcb49a8c22e5b5e45bb6144cfe6",
+    "experiments_IMS/models/set1/preprocessing.json": "a6d33e14833b677521f8a6cdda0339e00f61c8d92345bfa69ddbe4c45efd3636",
+    "experiments_IMS/models/set1/RF_42.joblib": "9c697c9a93cef588d00bf47aae923b5596f60242f99d6a47bd7abd69acd08723",
+    "experiments_IMS/models/set1/RF_42.json": "4cebe8cb0872fc75f0c5fcf8086e41ed83a87c63fece260ef923eecd097c8b03",
+    "experiments_IMS/models/set1/RF_43.joblib": "64108a9d714f213e033882ec71661049b0f6d23dd34449fc016e39e3a00fd75d",
+    "experiments_IMS/models/set1/RF_43.json": "13d4780aae740d59b55a15148b9a5180a904284c30cc02d466775f7cae776895",
+    "experiments_IMS/models/set1/RF_44.joblib": "74272b2a2903e4ca77ffad3b9fec4cc568acf8e096c5d03eced6150a3b3b9749",
+    "experiments_IMS/models/set1/RF_44.json": "dbf73a162864e0b4353b5188a8716fa9a7321ca5997c9503e074728e3fff5717",
+    "experiments_IMS/models/set1/XGB_42.json": "1a5a608ffd822ada52516f2f1697e83da469b7f405fb2516368ce649106d8991",
+    "experiments_IMS/models/set1/XGB_42.ubj": "0105e3e31e328771707bdc91ce5f1df6ef581abfd76ebcddb9649ef737942b1d",
+    "experiments_IMS/models/set1/XGB_43.json": "5a045f229934232fc5243ab1c1d79fd6d49c7e0cff0021781ee8cf175b9da4e9",
+    "experiments_IMS/models/set1/XGB_43.ubj": "0105e3e31e328771707bdc91ce5f1df6ef581abfd76ebcddb9649ef737942b1d",
+    "experiments_IMS/models/set1/XGB_44.json": "366a7a5468d937a89c3ac9c0d11bdfa1894c64c0fc95183ce52791f6f8a53abc",
+    "experiments_IMS/models/set1/XGB_44.ubj": "0105e3e31e328771707bdc91ce5f1df6ef581abfd76ebcddb9649ef737942b1d",
+    "processed_IMS/model_ready/test_set1/outer_refit/fit.npz": "849a12b26f3689413c826a8368d331e4b556857d95a924e2e505e8375524bf18",
+    "processed_IMS/model_ready/test_set1/outer_refit/fit_metadata.csv": "1149e5145e62d6c78ec379125fb61af109dbf9998d28ae8fd356983102b01081",
+    "processed_IMS/model_ready/test_set1/outer_refit/preprocessing.json": "a6d33e14833b677521f8a6cdda0339e00f61c8d92345bfa69ddbe4c45efd3636"
+  },
+  "configurations": {
+    "RF": {
+      "selected": 1,
+      "params": {
+        "n_estimators": 80,
+        "max_depth": 12,
+        "min_samples_leaf": 2
+      },
+      "budget": null,
+      "inner_rmse": 436.40768783055165
+    },
+    "XGB": {
+      "selected": 0,
+      "params": {
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "min_child_weight": 3
+      },
+      "budget": 24,
+      "inner_rmse": 316.152564360344
+    },
+    "LSTM": {
+      "selected": 0,
+      "params": {
+        "lr": 0.001
+      },
+      "budget": 11,
+      "inner_rmse": 286.4099524323966
+    },
+    "GRU": {
+      "selected": 0,
+      "params": {
+        "lr": 0.001
+      },
+      "budget": 11,
+      "inner_rmse": 278.2095314615271
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "family": "LSTM",
+  "seed": 44,
+  "fold": "set1",
+  "feature_count": 19,
+  "training_device": "cuda",
+  "model_file": "experiments_IMS/models/set1/LSTM_44.pt",
+  "model_sha256": "230fe95aa858f8d6fc92850d262f8137bd0c0bcb49a8c22e5b5e45bb6144cfe6",
+  "config": {
+    "selected": 0,
+    "params": {
+      "lr": 0.001
+    },
+    "budget": 11,
+    "inner_rmse": 286.4099524323966
+  },
+  "center": 322.9060128964581,
+  "scale": 228.94964144569283,
+  "best": 11,
+  "seconds": 1.2694077000001016,
+  "parameters": 21825,
+  "history": [
+    {
+      "step": 1,
+      "train_scaled_mse": 0.6658309698104858
+    },
+    {
+      "step": 2,
+      "train_scaled_mse": 0.24134646356105804
+    },
+    {
+      "step": 3,
+      "train_scaled_mse": 0.13985052704811096
+    },
+    {
+      "step": 4,
+      "train_scaled_mse": 0.10228318721055984
+    },
+    {
+      "step": 5,
+      "train_scaled_mse": 0.08846298605203629
+    },
+    {
+      "step": 6,
+      "train_scaled_mse": 0.08231385052204132
+    },
+    {
+      "step": 7,
+      "train_scaled_mse": 0.07466815412044525
+    },
+    {
+      "step": 8,
+      "train_scaled_mse": 0.06954026222229004
+    },
+    {
+      "step": 9,
+      "train_scaled_mse": 0.06153302639722824
+    },
+    {
+      "step": 10,
+      "train_scaled_mse": 0.059224456548690796
+    },
+    {
+      "step": 11,
+      "train_scaled_mse": 0.05524975433945656
+    }
+  ]
+}

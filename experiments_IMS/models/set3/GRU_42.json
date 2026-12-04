@@ -1,0 +1,88 @@
+{
+  "family": "GRU",
+  "seed": 42,
+  "fold": "set3",
+  "feature_count": 22,
+  "training_device": "cuda",
+  "model_file": "experiments_IMS/models/set3/GRU_42.pt",
+  "model_sha256": "eb6f1034b3f6c4865700560fa7edac98a7f7250b539fe3c06afbe3191b81c9ed",
+  "config": {
+    "selected": 1,
+    "params": {
+      "lr": 0.0003
+    },
+    "budget": 16,
+    "inner_rmse": 352.669809349084
+  },
+  "center": 274.6734099387157,
+  "scale": 231.80563422119698,
+  "best": 16,
+  "seconds": 2.620020299999851,
+  "parameters": 16961,
+  "history": [
+    {
+      "step": 1,
+      "train_scaled_mse": 0.6951649785041809
+    },
+    {
+      "step": 2,
+      "train_scaled_mse": 0.42138877511024475
+    },
+    {
+      "step": 3,
+      "train_scaled_mse": 0.286129355430603
+    },
+    {
+      "step": 4,
+      "train_scaled_mse": 0.19773319363594055
+    },
+    {
+      "step": 5,
+      "train_scaled_mse": 0.17159318923950195
+    },
+    {
+      "step": 6,
+      "train_scaled_mse": 0.14712275564670563
+    },
+    {
+      "step": 7,
+      "train_scaled_mse": 0.13324972987174988
+    },
+    {
+      "step": 8,
+      "train_scaled_mse": 0.12088079750537872
+    },
+    {
+      "step": 9,
+      "train_scaled_mse": 0.11303745210170746
+    },
+    {
+      "step": 10,
+      "train_scaled_mse": 0.1053897961974144
+    },
+    {
+      "step": 11,
+      "train_scaled_mse": 0.10006045550107956
+    },
+    {
+      "step": 12,
+      "train_scaled_mse": 0.09376130998134613
+    },
+    {
+      "step": 13,
+      "train_scaled_mse": 0.0931260734796524
+    },
+    {
+      "step": 14,
+      "train_scaled_mse": 0.08461946994066238
+    },
+    {
+      "step": 15,
+      "train_scaled_mse": 0.0806598886847496
+    },
+    {
+      "step": 16,
+      "train_scaled_mse": 0.07707522064447403
+    }
+  ]
+}

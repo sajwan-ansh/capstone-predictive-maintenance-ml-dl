@@ -1,0 +1,18 @@
+{
+  "sha256": {
+    "processed_IMS/recording_audit.csv": "eea246807477c58449fd008ff3a7f2332248ad418582dfd82e13802083bb0712",
+    "processed_IMS/model_ready/test_set1/outer_refit/test.npz": "42426c972efbb8fe9c557e63059ada95ba6a89d09a16d95c26a1588a7432f3e5",
+    "processed_IMS/model_ready/test_set1/outer_refit/test_metadata.csv": "8bd4ef8d61e89583a4065b2fe6a6360974823026dc298641a02fc31de938cfae",
+    "experiments_IMS/configuration/set1_freeze.json": "ebf402d988c1c82e5d5e6eab54d9a8e1c590b8571931f1f1af1802c6627fabd0",
+    "processed_IMS/model_ready/test_set2/outer_refit/test.npz": "e5f6f98c13025b26be2d437e5a919281a1adf8a231dbfdeb25e290ea8747823e",
+    "processed_IMS/model_ready/test_set2/outer_refit/test_metadata.csv": "cadd1c0afc6edd06cdad289b9307c1406df08dfcaf067d77a2619b7024995301",
+    "experiments_IMS/configuration/set2_freeze.json": "d4fb3c4c3711a5bd75aa0e7d6596c05b05a7ee701da31599c5a14756792e5e54",
+    "processed_IMS/model_ready/test_set3/outer_refit/test.npz": "7bdf2609edb374d293fd981f6de4b6478586c7a2006aad2175f28e9b9c532503",
+    "processed_IMS/model_ready/test_set3/outer_refit/test_metadata.csv": "8d6373abd78f5767f42252f73b9a57ae6d5d4381e71f9ae3a5936865f001c54e",
+    "experiments_IMS/configuration/set3_freeze.json": "f32bc38a7e1466ae59eb7a8abd6680079f1244ef413d0a85eab537cc90b84663"
+  },
+  "primary_seed": 42,
+  "asymmetric_overestimate_weight": 2,
+  "asymmetric_underestimate_weight": 1,
+  "asymmetric_scale": "outer fit RUL median in hours"
+}

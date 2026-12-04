@@ -1,0 +1,48 @@
+{
+  "family": "LSTM",
+  "seed": 44,
+  "fold": "set3",
+  "feature_count": 22,
+  "training_device": "cuda",
+  "model_file": "experiments_IMS/models/set3/LSTM_44.pt",
+  "model_sha256": "59ab9ec4ae675723edf65ac0aa2b5721dfa71a6b5cff8b9a52a55cf2687c27e6",
+  "config": {
+    "selected": 1,
+    "params": {
+      "lr": 0.0003
+    },
+    "budget": 6,
+    "inner_rmse": 291.5199827058651
+  },
+  "center": 274.6734099387157,
+  "scale": 231.80563422119698,
+  "best": 6,
+  "seconds": 0.6943301000001156,
+  "parameters": 22593,
+  "history": [
+    {
+      "step": 1,
+      "train_scaled_mse": 0.8381544947624207
+    },
+    {
+      "step": 2,
+      "train_scaled_mse": 0.48839834332466125
+    },
+    {
+      "step": 3,
+      "train_scaled_mse": 0.28049179911613464
+    },
+    {
+      "step": 4,
+      "train_scaled_mse": 0.18450622260570526
+    },
+    {
+      "step": 5,
+      "train_scaled_mse": 0.15166069567203522
+    },
+    {
+      "step": 6,
+      "train_scaled_mse": 0.12485520541667938
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "checkpoints": 36,
+  "baseline_definitions": 9,
+  "reproduced_prediction_rows": 141420,
+  "relative_tolerance": 1e-07,
+  "absolute_tolerance_hours": 1e-06,
+  "independently_recalculated": [
+    "fold_metrics",
+    "bearing_metrics",
+    "pooled_metrics",
+    "experiment_balanced_metrics"
+  ],
+  "verified_freeze_artifacts": 102
+}

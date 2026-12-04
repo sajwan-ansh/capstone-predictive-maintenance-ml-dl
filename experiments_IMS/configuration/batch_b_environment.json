@@ -1,0 +1,16 @@
+{
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "executable": ".venv_fd004_dl/Scripts/python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "logical_cpus": 12,
+  "torch": "2.8.0+cu126",
+  "cuda": "12.6",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "recurrent_device": "cuda",
+  "sklearn": "1.6.1",
+  "xgboost": "3.1.2",
+  "numpy": "2.1.3",
+  "pandas": "2.2.3",
+  "batch_a_verification_sha256": "47065c42fbe29e5dc4ac0c6955c765ebe09f0d0687259e39355c09884bcad4ef"
+}
