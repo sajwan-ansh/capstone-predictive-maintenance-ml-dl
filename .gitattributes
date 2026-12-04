@@ -1,0 +1,3 @@
+# Preserve published research and frozen inputs byte for byte.
+experiments_FD004/** -text
+processed_FD004/** -text

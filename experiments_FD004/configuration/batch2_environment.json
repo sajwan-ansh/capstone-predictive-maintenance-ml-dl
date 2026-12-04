@@ -1,0 +1,29 @@
+{
+  "python": "3.13.5",
+  "executable": ".venv_fd004_dl/Scripts/python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.8.0+cu126",
+  "cuda_runtime": "12.6",
+  "cudnn": 91002,
+  "nvidia_driver": "576.02",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "compute_capability": [
+    8,
+    9
+  ],
+  "total_vram_mib": 6140.5,
+  "gpu_matmul_result": [
+    [
+      7.0,
+      10.0
+    ],
+    [
+      15.0,
+      22.0
+    ]
+  ],
+  "cpu_intraop_threads": 2,
+  "cudnn_deterministic": true,
+  "cudnn_benchmark": false,
+  "cublas_workspace_config": ":4096:8"
+}

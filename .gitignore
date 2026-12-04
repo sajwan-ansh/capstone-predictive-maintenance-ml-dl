@@ -1,12 +1,44 @@
-data/raw/
-data/processed/
+# NASA distributions and locally generated numerical arrays
+/CMAPSSData/
+/data/raw/
+/data/processed/
 *.npy
 *.npz
-*.joblib
-*.pkl
-.ipynb_checkpoints/
+
+# Python environments, caches, and installers
+.venv*/
+venv*/
+env/
 __pycache__/
-.venv/
-venv/
-.env
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.whl
+*.exe
+*.msi
+*.zip
+
+# Notebook, editor, and scratch files
+.ipynb_checkpoints/
+*.bak
+*.tmp
+*.log
 .vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets*.json
+
+# Academic submissions. Retain the generated experimental figures.
+*.doc
+*.docx
+*.pdf
+!/experiments_FD004/**/figures/*.pdf

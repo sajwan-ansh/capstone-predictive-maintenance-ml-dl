@@ -1,0 +1,63 @@
+{
+    "dataset": "NASA C-MAPSS FD004",
+    "random_state": 42,
+    "prediction_task": "RUL regression",
+    "rul_target": "uncapped",
+    "window_size": 30,
+    "stride": 1,
+    "selected_sensors": [
+        "sensor_2",
+        "sensor_3",
+        "sensor_4",
+        "sensor_6",
+        "sensor_7",
+        "sensor_8",
+        "sensor_9",
+        "sensor_10",
+        "sensor_11",
+        "sensor_12",
+        "sensor_13",
+        "sensor_14",
+        "sensor_15",
+        "sensor_16",
+        "sensor_17",
+        "sensor_20",
+        "sensor_21"
+    ],
+    "ml_input_features": 510,
+    "dl_input_shape": [
+        30,
+        17
+    ],
+    "fitting_engines": 199,
+    "validation_engines": 50,
+    "official_test_engines": 248,
+    "fitting_samples": 49294,
+    "validation_samples": 11955,
+    "official_benchmark_samples": 248,
+    "models": [
+        "Random Forest",
+        "XGBoost",
+        "LSTM",
+        "GRU"
+    ],
+    "primary_selection_metric": "Validation RMSE",
+    "validation_weighting": "Window-level",
+    "additional_validation": "Engine-balanced evaluation",
+    "secondary_metrics": [
+        "MAE",
+        "R2",
+        "NASA_Score",
+        "Mean_NASA_Score"
+    ],
+    "computational_metrics": [
+        "Training_Time_Seconds",
+        "Inference_Time_Milliseconds_Per_Sample",
+        "Model_Size_MiB"
+    ],
+    "negative_prediction_policy": "Clip to zero",
+    "upper_prediction_cap": null,
+    "test_data_used_for_training": false,
+    "test_data_used_for_hyperparameter_selection": false,
+    "final_benchmark": "One terminal window per official test engine"
+}

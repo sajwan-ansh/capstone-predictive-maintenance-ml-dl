@@ -1,0 +1,84 @@
+{
+    "dataset": "NASA C-MAPSS FD004",
+    "partitioning": {
+        "method": "engine_based",
+        "validation_fraction": 0.2,
+        "random_state": 42,
+        "shuffle": true,
+        "fitting_engines": 199,
+        "validation_engines": 50,
+        "testing_engines": 248
+    },
+    "operating_conditions": {
+        "setting_features": [
+            "setting_1",
+            "setting_2",
+            "setting_3"
+        ],
+        "setting_scaler": "StandardScaler",
+        "clustering_method": "KMeans",
+        "number_of_regimes": 6,
+        "kmeans_random_state": 42,
+        "fitted_on": "fitting_partition"
+    },
+    "feature_selection": {
+        "original_sensor_count": 21,
+        "removed_sensors": [
+            "sensor_1",
+            "sensor_5",
+            "sensor_18",
+            "sensor_19"
+        ],
+        "retained_sensor_count": 17,
+        "method": "constant_within_all_operating_regimes"
+    },
+    "normalization": {
+        "method": "regime_specific_standardization",
+        "fitted_on": "fitting_partition",
+        "standard_deviation_ddof": 0,
+        "zero_variance_tolerance": 1e-10,
+        "sensor_16_minimum_scale": 0.01
+    },
+    "rul": {
+        "target": "Remaining Useful Life",
+        "unit": "operational_cycles",
+        "capped": false
+    },
+    "temporal_windows": {
+        "window_size": 30,
+        "stride": 1,
+        "padding_method": "first_observation_left_padding",
+        "target_alignment": "final_actual_cycle",
+        "include_short_history_engines": true
+    },
+    "model_inputs": {
+        "machine_learning_models": [
+            "Random Forest",
+            "XGBoost"
+        ],
+        "deep_learning_models": [
+            "LSTM",
+            "GRU"
+        ],
+        "flattened_feature_count": 510,
+        "sequence_shape": [
+            30,
+            17
+        ],
+        "data_type": "float32",
+        "flattening_order": "C"
+    },
+    "official_benchmark": {
+        "evaluation_method": "final_observed_cycle_per_engine",
+        "total_engines": 248,
+        "short_history_engines": 11,
+        "full_history_engines": 237
+    },
+    "software_versions": {
+        "python": "3.13.5",
+        "numpy": "2.1.3",
+        "pandas": "2.2.3",
+        "scikit_learn": "1.6.1",
+        "joblib": "1.4.2"
+    }
+}
