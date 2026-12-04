@@ -1,0 +1,5 @@
+Model,Learning_Rate,Validation_RMSE,Best_Epoch,Epochs_Run,Checkpoint,Fit_MSE_Best_Epoch,Fit_MSE_Last_Epoch,Validation_RMSE_Last_Epoch,Selected
+LSTM,0.001,57.7143669128418,1,8,experiments_FD004/models/lstm_best.pt,3270.85009765625,1441.9671630859375,60.72262954711914,False
+LSTM,0.0003,56.9848518371582,2,9,experiments_FD004/batch3/sensitivity/models/lstm_best.pt,2881.2197265625,1837.078125,61.22213745117188,True
+GRU,0.001,55.352272033691406,3,10,experiments_FD004/models/gru_best.pt,2393.74267578125,1516.9210205078125,58.91386413574219,True
+GRU,0.0003,55.702430725097656,6,13,experiments_FD004/batch3/sensitivity/models/gru_best.pt,2426.720458984375,1909.5303955078125,56.303810119628906,False

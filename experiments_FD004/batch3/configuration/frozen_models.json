@@ -1,0 +1,66 @@
+{
+  "selection": "Lowest clipped validation RMSE per recurrent architecture. Original candidate wins exact ties.",
+  "validation_only": true,
+  "models": {
+    "Mean baseline": {
+      "path": "experiments_FD004/configuration/baseline_parameters.json",
+      "sha256": "60f93c33bbbfcc6b7f58f9b07cc2ee0e75eebe7535a56febff3d3f27e55afa96"
+    },
+    "Median baseline": {
+      "path": "experiments_FD004/configuration/baseline_parameters.json",
+      "sha256": "60f93c33bbbfcc6b7f58f9b07cc2ee0e75eebe7535a56febff3d3f27e55afa96"
+    },
+    "Age baseline": {
+      "path": "experiments_FD004/configuration/baseline_parameters.json",
+      "sha256": "60f93c33bbbfcc6b7f58f9b07cc2ee0e75eebe7535a56febff3d3f27e55afa96"
+    },
+    "Random Forest": {
+      "path": "experiments_FD004/models/random_forest.joblib",
+      "sha256": "15ce86f93a623f0a24412e7cad3590fe10027e5b5ecf945de88cb6825582d226"
+    },
+    "XGBoost": {
+      "path": "experiments_FD004/models/xgboost.ubj",
+      "sha256": "6b52465c53ec0d46b201001edc4df2e5d45c379e742171958bf8a24eea08ece9"
+    },
+    "LSTM": {
+      "path": "experiments_FD004/batch3/sensitivity/models/lstm_best.pt",
+      "sha256": "99f5e3a7e7d5ea2f6d95633ec21be36aece34b7a3963ba0d56ea568538a90564",
+      "learning_rate": 0.0003,
+      "best_epoch": 2
+    },
+    "GRU": {
+      "path": "experiments_FD004/models/gru_best.pt",
+      "sha256": "26ce9da736056d9b13d1347abe199ea7f854ccfb437a97bf36b254ef094d2beb",
+      "learning_rate": 0.001,
+      "best_epoch": 3
+    }
+  },
+  "robustness_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "noise_sd": [
+    0,
+    0.05,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "missing_channel_counts": [
+    1,
+    3,
+    5
+  ],
+  "history_lengths": [
+    5,
+    10,
+    15,
+    20,
+    30
+  ],
+  "bootstrap_seed": 42,
+  "bootstrap_resamples": 5000
+}
