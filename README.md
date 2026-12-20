@@ -1,5 +1,7 @@
 # A Comparative Evaluation of Machine Learning and Deep Learning Frameworks for Robust and Explainable Predictive Maintenance
 
+[![Launch App](https://img.shields.io/badge/Launch%20App-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://predictive-maintenance-analytics-ansh.streamlit.app/)
+
 ## Project overview
 
 This research capstone compares four trained remaining useful life (RUL) predictors and three baselines on NASA C-MAPSS FD004 and IMS Bearing. FD004 Steps 1?29 and IMS Steps 1?34 are complete. The repository contains executed notebooks, fitted artifacts, recorded predictions, model checkpoints, analysis scripts, and publication figures.
@@ -168,8 +170,9 @@ A newly trained benchmark has a different historical inventory, so the publicati
 
 ## Predictive Maintenance Analytics (Batch D)
 
-The local Streamlit application supports frozen-model inference, benchmark replay, validated CSV uploads, robustness scenarios, explainability, and research comparisons for FD004 and IMS Bearing.
+The Streamlit application supports frozen-model inference, benchmark replay, validated CSV uploads, robustness scenarios, explainability, and research comparisons for FD004 and IMS Bearing. The public deployment runs on Streamlit Community Cloud.
 
+- [Launch the live application](https://predictive-maintenance-analytics-ansh.streamlit.app/)
 - [Application setup and launch](app/README.md)
 - [Application guide](app/APPLICATION_GUIDE.md)
 - [Faculty demonstration guide](app/FACULTY_DEMO_GUIDE.md)
