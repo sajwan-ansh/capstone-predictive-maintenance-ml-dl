@@ -24,7 +24,8 @@ STYLE = """
 .block-container {max-width: 1320px; padding-top: 2rem; padding-bottom: 2rem;}
 [data-testid="stSidebar"] {border-right: 1px solid #d7e2eb;}
 [data-testid="stMetric"] {border: 1px solid #d7e2eb; border-top: 3px solid #12786a;
-border-radius: .45rem; padding: .65rem .85rem; background: #f6fafc;}
+border-radius: .45rem; padding: .65rem .85rem; background: transparent;
+background: color-mix(in srgb, currentColor 5%, transparent);}
 [data-testid="stMetricValue"] {font-size: clamp(1.25rem, 2.4vw, 2rem);}
 h1 {font-size: clamp(1.45rem, 3vw, 2.25rem);}
 h2 {font-size: 1.35rem;}
