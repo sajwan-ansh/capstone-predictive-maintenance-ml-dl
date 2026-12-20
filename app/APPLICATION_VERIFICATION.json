@@ -1,0 +1,155 @@
+{
+  "status": "passed",
+  "tests": 5,
+  "failures": [],
+  "FD004": {
+    "windows": 248,
+    "reconstruction": "exact float32",
+    "runtime_max_abs_cycles": {
+      "Random Forest": 5.684341886080802E-14,
+      "XGBoost": 0.0,
+      "LSTM": 0.0,
+      "GRU": 0.0
+    },
+    "cpu_recurrent_max_abs_cycles": {
+      "LSTM": 0.0425567626953125,
+      "GRU": 0.00042724609375
+    },
+    "cuda": true
+  },
+  "IMS": {
+    "checkpoints": 36,
+    "model_prediction_rows": 113136,
+    "folds": {
+      "set1": {
+        "windows": 4026,
+        "features": 19,
+        "reconstruction": "exact float32",
+        "max_abs_hours": {
+          "Random Forest/42": 1.1368683772161603E-13,
+          "XGBoost/42": 0.0,
+          "LSTM/42": 0.0,
+          "GRU/42": 0.0,
+          "Random Forest/43": 2.2737367544323206E-13,
+          "XGBoost/43": 0.0,
+          "LSTM/43": 0.0,
+          "GRU/43": 0.0,
+          "Random Forest/44": 1.1368683772161603E-13,
+          "XGBoost/44": 0.0,
+          "LSTM/44": 0.0,
+          "GRU/44": 0.0
+        }
+      },
+      "set2": {
+        "windows": 978,
+        "features": 22,
+        "reconstruction": "exact float32",
+        "max_abs_hours": {
+          "Random Forest/42": 2.2737367544323206E-13,
+          "XGBoost/42": 0.0,
+          "LSTM/42": 0.0,
+          "GRU/42": 0.0,
+          "Random Forest/43": 2.2737367544323206E-13,
+          "XGBoost/43": 0.0,
+          "LSTM/43": 0.0,
+          "GRU/43": 0.0,
+          "Random Forest/44": 2.2737367544323206E-13,
+          "XGBoost/44": 0.0,
+          "LSTM/44": 0.0,
+          "GRU/44": 0.0
+        }
+      },
+      "set3": {
+        "windows": 4424,
+        "features": 22,
+        "reconstruction": "exact float32",
+        "max_abs_hours": {
+          "Random Forest/42": 1.1368683772161603E-13,
+          "XGBoost/42": 0.0,
+          "LSTM/42": 0.0,
+          "GRU/42": 0.0,
+          "Random Forest/43": 1.1368683772161603E-13,
+          "XGBoost/43": 0.0,
+          "LSTM/43": 0.0,
+          "GRU/43": 0.0,
+          "Random Forest/44": 1.1368683772161603E-13,
+          "XGBoost/44": 0.0,
+          "LSTM/44": 0.0,
+          "GRU/44": 0.0
+        }
+      }
+    }
+  },
+  "streamlit_app_test": {
+    "pages": [
+      "Overview",
+      "Predict & Monitor",
+      "Scenario Lab",
+      "Explainable AI",
+      "Model Performance",
+      "Cross-Dataset Research",
+      "Methodology and Limitations"
+    ],
+    "both_datasets_inference": true,
+    "state_and_reset": true,
+    "export_controls": true,
+    "scenario_changes_predictions": true
+  },
+  "unchanged_required_files": 148,
+  "verified_frozen_hashes": 105,
+  "browser_verification": {
+    "status": "passed",
+    "url": "http://127.0.0.1:8514/",
+    "pages": [
+      "Overview",
+      "Predict & Monitor",
+      "Scenario Lab",
+      "Explainable AI",
+      "Model Performance",
+      "Cross-Dataset Research",
+      "Methodology and Limitations"
+    ],
+    "fd004_demo": {
+      "asset": 1,
+      "unit": "operating cycles",
+      "scenario": "sensor_11 omitted with five retained cycles",
+      "tree_shap": "verified in browser",
+      "predictions": [
+        46.06179428890625,
+        38.61675262451172,
+        29.454566955566406,
+        32.67167663574219
+      ],
+      "cycle": 230,
+      "reference_rul": 22
+    },
+    "ims_demo": {
+      "scenario": "SD 0.28, RMS omitted; seed 42",
+      "reference_rul": 0,
+      "bearing": 1,
+      "unit": "calendar hours",
+      "gru_local_sensitivity": "verified in browser",
+      "tree_shap": "verified in browser",
+      "fold": "set2",
+      "anchor": "2004-02-19 06:22:39",
+      "predictions": [
+        334.4372211888228,
+        395.8350830078125,
+        313.6813438966728,
+        271.5192471832389
+      ],
+      "seed": 42
+    },
+    "download_checks": [
+      "prediction-comparison.csv: four rows, model checkpoints and reference errors",
+      "scenario-results.csv: four rows, scenario settings and signed changes"
+    ],
+    "layout_fixes": [
+      "shortened signed-error card deltas",
+      "reserved chart legend space",
+      "widened benchmark bars and differentiated baseline colors"
+    ],
+    "screenshots": 13,
+    "reset": "verified"
+  }
+}

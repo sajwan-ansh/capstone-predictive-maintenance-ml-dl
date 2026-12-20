@@ -165,3 +165,14 @@ Run the following commands in order from the scratch checkout. The extractor and
 ```
 
 A newly trained benchmark has a different historical inventory, so the publication-only archival comparison in the summarizer needs the corresponding new run's inventory. For exact audit and comparison use the shipped artifacts. FD004 generated NumPy arrays are locally regenerated from the original NASA distribution as documented above. Raw archives, waveform recordings, temporary extraction checkpoints and local Python environments remain outside Git.
+
+## Predictive Maintenance Analytics (Batch D)
+
+The local Streamlit application supports frozen-model inference, benchmark replay, validated CSV uploads, robustness scenarios, explainability, and research comparisons for FD004 and IMS Bearing.
+
+- [Application setup and launch](app/README.md)
+- [Application guide](app/APPLICATION_GUIDE.md)
+- [Faculty demonstration guide](app/FACULTY_DEMO_GUIDE.md)
+- [Verification report](app/APPLICATION_VERIFICATION.json)
+
+![Predict and Monitor dashboard](app/screenshots/fd004.jpg)
