@@ -40,7 +40,7 @@ class ApplicationTests(unittest.TestCase):
     def test_fd004_full_parity(self):
         root = self.registry.root
         saved = table(root, FD_TERMINAL)
-        expected = np.load(root / "processed_FD004/arrays/X_test_final.npy")
+        expected = np.load(self.registry.path(self.registry.fd_fixture))
         groups = dict(tuple(self.fd.examples.groupby("engine_id")))
         rebuilt = np.stack([self.fd.history(groups[row.engine_id], row.cycle).tensor()
                             for row in saved.itertuples()])

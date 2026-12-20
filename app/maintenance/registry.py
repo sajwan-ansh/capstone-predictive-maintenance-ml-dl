@@ -27,14 +27,18 @@ class Registry:
         for manifest in self.ims.values():
             frozen.update(manifest["artifacts"])
         self.frozen = frozen
+        self.fd_replay = ("CMAPSSData/test_FD004.txt" if (self.root / "CMAPSSData/test_FD004.txt").is_file()
+                          else "app/assets/fd004_replay.csv.gz")
+        self.fd_fixture = ("processed_FD004/arrays/X_test_final.npy"
+                           if (self.root / "processed_FD004/arrays/X_test_final.npy").is_file()
+                           else "app/assets/X_test_final.npy")
         fixtures = [
-            "CMAPSSData/test_FD004.txt", "processed_IMS/rul_targets.csv",
+            self.fd_replay, self.fd_fixture, "processed_IMS/rul_targets.csv",
             *(f"{FD_DATA}/{name}" for name in (
                 "configuration/selected_sensors.json", "configuration/ml_feature_names.json",
                 "configuration/preprocessing_config.json", "metadata/metadata_test_final.csv",
                 "preprocessing/setting_scaler.joblib", "preprocessing/kmeans.joblib",
                 "preprocessing/regime_means.csv", "preprocessing/safe_regime_stds.csv",
-                "arrays/X_test_final.npy",
             )),
         ]
         for fold in FOLDS:

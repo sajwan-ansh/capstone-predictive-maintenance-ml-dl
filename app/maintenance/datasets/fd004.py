@@ -21,8 +21,11 @@ class FD004:
 
     @cached_property
     def examples(self):
+        path = self.registry.path(self.registry.fd_replay)
+        if path.name.endswith(".csv.gz"):
+            return pd.read_csv(path, float_precision="round_trip")[self.columns]
         columns = [ASSET, TIME, *SETTINGS, *(f"sensor_{i}" for i in range(1, 22))]
-        return pd.read_csv(self.registry.path("CMAPSSData/test_FD004.txt"),
+        return pd.read_csv(path,
                            sep=r"\s+", header=None, names=columns, float_precision="round_trip")[self.columns]
 
     @cached_property

@@ -16,6 +16,12 @@ Open http://127.0.0.1:8501. The launch script uses the research project's `.venv
 
 The app expects the original `CMAPSSData`, `processed_FD004`, `processed_IMS`, `experiments_FD004` and `experiments_IMS` directories. It verifies frozen manifest hashes and checks required files at startup. Application settings also accept the `PMA_RESEARCH_ROOT` environment variable for direct Streamlit launches.
 
+## Streamlit Community Cloud
+
+Deploy this repository's `main` branch with `app/app.py` as the entry point and Python 3.13. The app locates the checked-out research artifacts automatically. The bundled FD004 replay file contains the selected sensors and operating settings from the 248 public NASA test trajectories, and the terminal fixture is included for verification. Local replay prefers the original files when present.
+
+`app/requirements.txt` specifies CPU-only inference packages for Linux hosting. The app displays the active inference device. FD004 recurrent CPU estimates can differ slightly from the archived CUDA values. The verification report records measured deviations from the original benchmark when running on the local test environment.
+
 ## Verify
 
 ```powershell

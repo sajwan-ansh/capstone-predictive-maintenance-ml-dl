@@ -12,7 +12,7 @@ if (-not $Python) {
 $Python = (Resolve-Path -LiteralPath $Python).Path
 Push-Location -LiteralPath $PSScriptRoot
 try {
-    $params = @('-B','-m','streamlit','run','app.py','--server.port',"$Port")
+    $params = @('-B','-m','streamlit','run','app.py','--server.address','127.0.0.1','--server.port',"$Port")
     if ($Headless) { $params += @('--server.headless','true') }
     & $Python @params
     exit $LASTEXITCODE

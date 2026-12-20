@@ -19,5 +19,6 @@ IMS_BATCH = "experiments_IMS/batch_c/results"
 def research_root() -> Path:
     value = os.environ.get("PMA_RESEARCH_ROOT")
     if not value:
-        raise ValueError("Set PMA_RESEARCH_ROOT to the original research directory or pass -ResearchRoot to launch.ps1.")
+        # Community Cloud checks out the application inside the research repository.
+        return Path(__file__).resolve().parents[2]
     return Path(value).expanduser().resolve()
